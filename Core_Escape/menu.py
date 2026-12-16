@@ -71,21 +71,21 @@ def draw_menu():
 
         (
             "EASY",
-            "[1] EASY - Map 1/4 lingkaran | Kabut Sedang",
+            "[1] EASY - Map 1/4 Lingkaran | Kabut Sedang",
             (115, 195, 130),
             CENTER[1] - 70
         ),
 
         (
             "NORMAL",
-            "[2] NORMAL - Map 2/3 lingkaran | Kabut Tebal",
+            "[2] NORMAL - Map 2/3 Lingkaran | Kabut Tebal",
             (225, 155, 95),
             CENTER[1] + 15
         ),
 
         (
             "HARD",
-            "[3] HARD - Map lingkaran Penuh | Kabut Gelap Ekstrem",
+            "[3] HARD - Map Lingkaran Penuh | Kabut Gelap Ekstrem",
             (165, 125, 215),
             CENTER[1] + 100
         )
@@ -242,7 +242,7 @@ def draw_gameover():
     )
 
     t2 = font.render(
-        "Klik layar atau tekan [R] untuk mencoba lagi",
+        "Klik layar atau tekan [R] untuk kembali ke menu",
         True,
         TEXT_DARK
     )
